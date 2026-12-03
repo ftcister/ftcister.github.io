@@ -106,15 +106,30 @@ async function main() {
     const section = document.querySelector('section');
     const wrapper = section.parentNode;
 
+    // The layout renders the header's mailto link from `email` and its <description>
+    // from `description` in _config.yml, so the PDF shows what the site shows.
+    const mailto = document.querySelector('header a[href^="mailto:"]');
+    if (!mailto) {
+      throw new Error('No mailto link in the page header: set `email` in _config.yml');
+    }
+    const email = mailto.getAttribute('href').slice('mailto:'.length);
+    const headline = document.querySelector('header description');
+    if (!headline) {
+      throw new Error('No <description> in the page header: set `description` in _config.yml');
+    }
+
     // Insert CV header before the main section
     const header = document.createElement('div');
     header.id = 'cv-header';
     header.innerHTML = `
       <div style="text-align:center; border-bottom: 1.5pt solid #333; padding-bottom: 6pt; margin-bottom: 4pt;">
         <div style="font-size: 19pt; font-weight: 700; color: #111; margin-bottom: 2pt;">FELIPE CISTERNAS ÁLVAREZ</div>
-        <div style="font-size: 8pt; color: #555;">fcistemas.dev@gmail.com &nbsp;|&nbsp; linkedin.com/in/felipecisternasalvarez &nbsp;|&nbsp; github.com/ftcister &nbsp;|&nbsp; Santiago, Chile</div>
+        <div id="cv-headline" style="font-size: 10.5pt; color: #333; margin-bottom: 3pt;"></div>
+        <div style="font-size: 8pt; color: #555;"><span id="cv-email"></span> &nbsp;|&nbsp; linkedin.com/in/felipecisternasalvarez &nbsp;|&nbsp; github.com/ftcister &nbsp;|&nbsp; Santiago, Chile</div>
       </div>
     `;
+    header.querySelector('#cv-headline').textContent = headline.textContent.trim();
+    header.querySelector('#cv-email').textContent = email;
     wrapper.insertBefore(header, section);
 
     // Wrap each logical section (between h2 tags) in a div
