@@ -4,15 +4,15 @@ layout: default
 
 ## About Me
 
-I'm a passionate Computer Science Engineer from Chile, currently pursuing my Master's degree at Federico Santa Maria University. With a keen interest in Machine Learning and Data Science, I've had the privilege to work on several innovative projects, turning ideas into reality. I believe in the power of technology to transform and improve the lives of people around the world.
+Machine Learning Engineer with 4+ years of industry experience, currently at NotCo, where I take AI for food R&D from research to production: LLM agents and RAG, multi-agent simulations, Bayesian optimization and graph neural networks.
 
 ---
 
 ## Education
 
-- **M.Sc in Computer Science**  
+- **M.Sc in Computer Science (coursework completed)**  
   <a href="https://usm.cl/en/home/" target="_blank">Technical University Federico Santa María</a>  
-  01/2023 - Present, Valparaíso, Chile.
+  01/2023 - 12/2023, Valparaíso, Chile.
 
 - **Engineer's Degree, Computer Science**  
   <a href="https://usm.cl/en/home/" target="_blank">Technical University Federico Santa María</a>  
@@ -26,43 +26,54 @@ I'm a passionate Computer Science Engineer from Chile, currently pursuing my Mas
 
 ## Work Experience
 
-- **Machine Learning Engineer, <a href="https://notco.com/cl/" target="_blank">NotCo.</a>**  
+- **Machine Learning Engineer, <a href="https://notco.com/cl/" target="_blank">NotCo</a>**  
   01/2024 - Present, Santiago, Chile.  
+  - Productionize multi-agent LLM simulations that predict consumer response to new product concepts, with guardrails, access control and traceable releases, in Giuseppe World.
   - Develop the Bayesian Optimization engine powering Giuseppe's AI-assisted experimentation platform.
   - Build LLM agents and RAG systems for food R&D in the Discovery Platform, an Agentic solution for Formulation and Research.
   - Train and finetune multimodal GNN and Transformer models for compound recommendation.
   - Develop shelf-life prediction models for food products, from exploratory analysis and baselines to a deployed pipeline.  
   - Lead AI-assisted development standards for the engineering team, shipping an internal coding-agent plugin with shared rules, skills and automated code review.  
 
-- **Data Scientist, <a href="https://digevo.com/en/" target="_blank">Digevo.</a>**  
+- **Data Scientist, <a href="https://digevo.com/en/" target="_blank">Digevo</a>**  
   03/2023 - 12/2023, Santiago, Chile.  
-  - Model and predict customer churn.  
-  - Conduct analyses and presentations on product usability and performance.  
-  - Develop and maintain business cases for the company's products.
-  - Improve Ads Recommendation System for Telecommunications Products.
+  - Modeled and predicted customer churn.  
+  - Conducted analyses and presentations on product usability and performance.  
+  - Developed and maintained business cases for the company's products.
+  - Improved the Ads Recommendation System for Telecommunications Products.
 
  
-- **AI Engineer, <a href="https://www.digevoventures.com/" target="_blank">Digevo Ventures.</a>**  
+- **AI Engineer, <a href="https://www.digevoventures.com/" target="_blank">Digevo Ventures</a>**  
   07/2022 - 12/2022, Santiago, Chile.   
-  - Work with Reinforcement Learning to develop a Deep Learning model that assists startups, recommending optimal business actions according to their status.  
+  - Worked with Reinforcement Learning to develop a Deep Learning model that assisted startups, recommending optimal business actions according to their status.  
 
 
-- **Data Scientist, <a href="https://myfuture.ai/" target="_blank">MyFuture-AI.</a>**  
+- **Data Scientist, <a href="https://myfuture.ai/" target="_blank">MyFuture-AI</a>**  
   07/2021 - 12/2021, Santiago, Chile.  
-  - Work with Computer Vision to develop an object detection model to recognize recyclable materials.  
-  - Develop a NER model based on Transformers to extract relevant information from invoices.  
+  - Worked with Computer Vision to develop an object detection model to recognize recyclable materials.  
+  - Developed a NER model based on Transformers to extract relevant information from invoices.  
  
 ---
 
 ## Teaching Experience
 
 - **Assistant Teacher INF3822, Applied Project I, <a href="https://mia.uc.cl/" target="_blank">Master in Artificial Intelligence, Pontifical Catholic University of Chile</a>**  
-  08/2025 - 12/2025 Santiago, Chile.
+  08/2025 - 12/2025, Santiago, Chile.
   - In charge of developing the practical classes and evaluations for Applied Project I, Teaching Retrieval Augmented Generation and Agentic Systems & Patterns.
 
 - **Assistant Teacher INF-395, Deep Learning, <a href="https://usm.cl/en/home/" target="_blank">Technical University Federico Santa María</a>**  
-  08/2023 - 12/2023 Valparaiso, Chile.
-  - In charge of developing the practical evaluations for the Deep Learning course, Teaching Keras, Tensorflow and Pytorch in tasks such as Classification, Regression, Object Detection, Semantic Segmentation, PINNs, Time Series and NLP.
+  08/2023 - 12/2023, Valparaíso, Chile.
+  - In charge of developing the practical evaluations for the Deep Learning course, Teaching Keras, TensorFlow and PyTorch in tasks such as Classification, Regression, Object Detection, Semantic Segmentation, PINNs, Time Series and NLP.
+
+---
+
+## Publications
+
+- **<a href="/projects/Quantum_Qiskit_Paper.pdf" target="_blank">Quantum Classification and Quantum Key Distribution</a>** (2024)  
+  J.-P. Villacura and **F. Cisternas**. Presented at <a href="https://www.ripaisc.net/tlisc-2024/" target="_blank">TLISC</a>, <a href="https://conferencia2024.clei.org/" target="_blank">CLEI 2024</a>, and published in <a href="https://revistas.um.edu.uy/index.php/ingenieria/issue/view/103" target="_blank">“Memoria Investigaciones en Ingeniería” (ISSN: 2301-1106)</a>, Emergent WOS.
+
+- **<a href="/projects/Survey_Cuantica.pdf" target="_blank">The Future of Computing: A Survey of Quantum Computing, Quantum Machine Learning, and Quantum Cryptography</a>** (2024)  
+  **F. Cisternas** and J.-P. Villacura. Presented at <a href="https://www.ripaisc.net/tlisc-2024/" target="_blank">TLISC</a>, <a href="https://conferencia2024.clei.org/" target="_blank">CLEI 2024</a>, and published in <a href="https://revistas.um.edu.uy/index.php/ingenieria/issue/view/103" target="_blank">“Memoria Investigaciones en Ingeniería” (ISSN: 2301-1106)</a>, Emergent WOS.
 
 ---
 
@@ -74,14 +85,6 @@ I'm a passionate Computer Science Engineer from Chile, currently pursuing my Mas
 
 - **<a href="/projects/Memoria_Felipe_Cisternas.pdf" target="_blank">Recommender System Focused on Bars Using Machine Learning Techniques</a>** (08/2023)   
   Thesis work with Maximum Distinction, to graduate as a Computer Science Engineer, on Neural Recommendation Systems.
-
-- **<a href="/projects/Quantum_Qiskit_Paper.pdf" target="_blank">Quantum Classification and Quantum Key Distribution</a>** (08/2023)  
-  Research and application on Quantum Machine Learning Classification and Quantum Key Distribution.  
-  [Accepted and presented at <a href="https://www.ripaisc.net/tlisc-2024/" target="_blank"> TLISC </a> in <a href="https://conferencia2024.clei.org/" target="_blank">CLEI 2024<a/> & published in <a href="https://revistas.um.edu.uy/index.php/ingenieria/issue/view/103" target="_blank">“Memoria Investigaciones en Ingeniería” (ISSN: 2301-1106)</a>, Emergent WOS.]
-
-- **<a href="/projects/Survey_Cuantica.pdf" target="_blank">The Future of Computing: A Survey of Quantum Computing, Quantum Machine Learning, and Quantum Cryptography</a>** (08/2023)  
-  Survey on Quantum Computing, in the topics of Machine learning and Cryptography.  
-  [Accepted and presented at <a href="https://www.ripaisc.net/tlisc-2024/" target="_blank"> TLISC </a> in <a href="https://conferencia2024.clei.org/" target="_blank">CLEI 2024<a/> & published in <a href="https://revistas.um.edu.uy/index.php/ingenieria/issue/view/103" target="_blank">“Memoria Investigaciones en Ingeniería” (ISSN: 2301-1106)</a>, Emergent WOS.]
 
 - **<a href="/projects/Proyecto_ML.pdf" target="_blank">Decoupling Food Segmentation</a>** (08/2022)  
   Research on semantic segmentation in food images.
@@ -97,32 +100,13 @@ I'm a passionate Computer Science Engineer from Chile, currently pursuing my Mas
   Multi-platform DJ music downloader for YouTube, Spotify, and Apple Music.
 
 - **<a href="https://github.com/ftcister/Cropy-Recommender-System" target="_blank">Cropy Recommender System</a>** (07/2022)  
-  Recommender System for Cropy Using Tensorflow.
+  Recommender System for Cropy Using TensorFlow.
 
 - **<a href="https://github.com/ftcister/black_hole_cuda" target="_blank">Interactive Black Hole Simulation</a>** (07/2022)  
   A black hole simulation using CUDA.
 
 - **<a href="https://github.com/ftcister/Lol-AI-Predict" target="_blank">League AI Matches Predictor</a>** (09/2021)  
   Deep Learning Model to predict the win percentage of professional e-sports team matches in League Of Legends with Keras.
-
----
-
-## Certificates
-
-- <a href="https://learn.microsoft.com/api/credentials/share/en-us/FelipeCisternas-5660/C7EE8D453511E660?sharingId" target="_blank">Microsoft Certified: Azure AI Fundamentals</a> (09/2023)  
-
-  
-- <a href="https://www.credly.com/badges/b07724ee-b81f-4847-a4cd-1ec410c4e141?source=linked_in_profile" target="_blank">Agile Explorer, IBM</a> (07/2022)  
-  
-  
-- <a href="https://www.coursera.org/account/accomplishments/certificate/E2CGZHB6UCGJ" target="_blank">Structuring Machine Learning Projects</a> (01/2021)  
-  
-  
-- <a href="https://www.coursera.org/account/accomplishments/certificate/JPQUYHSKGUTX" target="_blank">Improving Deep Neural Networks: Hyperparameter tuning, Regularization, and Optimization</a> (08/2020)  
-  
-  
-- <a href="https://www.coursera.org/account/accomplishments/certificate/BUBPU7V7CVGU" target="_blank">Neural Networks and Deep Learning</a> (07/2020)  
-   
 
 ---
 
@@ -148,8 +132,8 @@ I'm a passionate Computer Science Engineer from Chile, currently pursuing my Mas
 
 ## Skills
 
-- **Languages:** Python.
-- **ML/AI:** Pytorch, LLMs/RAG/Agents, Recommendation Systems, Bayesian Optimization, Machine Learning/Deep Learning, Data Science, Quantum Computing.
+- **Programming:** Python.
+- **ML/AI:** PyTorch, LLMs/RAG/Agents, Recommendation Systems, Bayesian Optimization, Machine Learning/Deep Learning, Data Science, Quantum Computing.
 - **Backend & Infra:** FastAPI/Celery, Docker/Kubernetes, Git, Cloud: GCP
 
 ---
